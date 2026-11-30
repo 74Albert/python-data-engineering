@@ -1,4 +1,4 @@
-# Data Engineering ETL Pipelines (Apache Airflow)
+# ETL Pipelines (Apache Airflow)
 
 Репозиторий с практическими проектами по построению ETL-пайплайнов, оркестрации задач и работе с базами данных.
 
